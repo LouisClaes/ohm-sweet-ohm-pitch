@@ -1,0 +1,23 @@
+#graph .gr-count { position: absolute; right: var(--margin); top: 150px; font-size: 26px; color: var(--ink-2); }
+#graph .gr-count b { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+#graph .gr-svg { position: absolute; left: var(--margin); top: 300px; overflow: visible; }
+#graph .gr-svg text { font-family: var(--font); }
+#graph .gr-e { stroke: var(--ink-3); stroke-width: 2.5; fill: none; }
+#graph .gr-el { font: 500 21px/1 var(--font); fill: var(--ink-2); paint-order: stroke; stroke: var(--bg); stroke-width: 8px; stroke-linejoin: round; }
+#graph .gr-el.mid, #graph .gr-nl.mid { text-anchor: middle; }
+#graph .n { font-weight: 700; fill: var(--ink); font-variant-numeric: tabular-nums; }
+#graph .gr-n .dot { fill: var(--ink); }
+#graph .gr-n .ring { fill: none; stroke: var(--accent); stroke-width: 5; opacity: 0; transition: opacity 500ms var(--fade); }
+#graph.s1 .gr-n:is([data-k="Asset"], [data-k="Company"], [data-k="Role"], [data-k="Topic"], [data-k="Document"]) .ring { opacity: 1; }
+#graph .gr-nn { font: 700 30px/1 var(--font-display); fill: var(--bg); text-anchor: middle; font-variant-numeric: tabular-nums; }
+#graph .gr-nl { font: 650 28px/1 var(--font-display); fill: var(--ink); letter-spacing: -0.01em; }
+#graph .gr-div { stroke: var(--line); stroke-width: 2; }
+#graph .gr-k { font: 600 20px/1 var(--mono); letter-spacing: 0.14em; fill: var(--accent); }
+#graph .gr-pe { stroke: var(--accent); stroke-width: 3; fill: none; }
+#graph .gr-pd { fill: var(--bg); stroke: var(--accent); stroke-width: 6; }
+#graph .gr-pd.s { stroke-width: 5; }
+#graph .gr-pn { font: 700 34px/1 var(--font-display); fill: var(--ink); letter-spacing: -0.015em; }
+#graph .gr-ps { font: 500 22px/1 var(--font); fill: var(--ink-2); }
+#graph .gr-pl { font: 600 24px/1 var(--font); fill: var(--ink); }
+#graph .gr-src { font: 400 17px/1 var(--mono); fill: var(--ink-3); }
+#graph .gr-lead { position: absolute; left: var(--margin); top: 884px; color: var(--ink); }

@@ -1,0 +1,40 @@
+/* Slide 2 · After. The phone itself is styled in 01-before.css under :is(#before, #after). */
+/* shared element: this slide is there at once, on top of slide 1's identical phone; only its words fade in */
+#after.is-active { transition: none; }
+#after .slide-no { opacity: 0; transition: opacity 500ms var(--fade); }
+#after.is-active .slide-no { opacity: 1; transition-delay: 300ms; }
+#after.af-cut .ph-card, #after.af-cut .ph-card *, #after.af-cut .ph-card::after, #after.af-cut .ph-badge { transition: none !important; }
+
+#after .af-say { position: absolute; left: var(--margin); top: 372px; width: 1060px; font: 700 124px/1.06 var(--font-display); letter-spacing: -0.042em; }
+#after .af-say.on { transition: none; }
+#after .af-say span { display: block; white-space: nowrap; opacity: 0; transform: translate3d(0, 22px, 0); transition: opacity 260ms var(--fade), transform 360ms var(--fade); }
+#after .af-say.on span { opacity: 1; transform: none; transition: opacity 560ms var(--fade) 1250ms, transform 800ms var(--ease) 1250ms; }
+#after .af-say.on .af-l2 { transition-delay: 1750ms; }
+#after .af-illus { position: absolute; left: var(--margin); top: 940px; }
+
+/* build 1: the alert, the one orange highlight */
+#after .af-alert { position: absolute; left: 0; right: 0; top: 0; height: 214px; z-index: 40; display: flex; gap: 15px; padding: 18px 20px 0 16px; border-radius: 30px;
+  background: #fff; color: #14262b; box-shadow: 0 0 0 4px var(--hl), 0 18px 40px rgba(4,24,30,.34); transform-origin: 50% 0;
+  opacity: 0; transform: translate3d(0, -110px, 0) scale(.92); transition: opacity 240ms var(--fade), transform 360ms var(--fade); }
+#after.s1 .af-alert { opacity: 1; transform: none; transition: opacity 300ms var(--fade) 150ms, transform 900ms var(--ease) 150ms; }
+#after .ph-app.ed { background: #fff; width: 84px; height: 84px; border-radius: 19px; overflow: hidden; box-shadow: 0 0 0 1px rgba(12,52,61,.16); }
+#after .ph-app.ed img { width: 100%; height: 100%; display: block; }
+#after .af-alert .w { position: relative; width: 60px; height: 24px; }
+#after .af-alert .w span { position: absolute; right: 0; top: 0; line-height: 24px; transition: opacity 360ms var(--fade); }
+#after .af-alert .w .fs { color: var(--hl-ink); font-size: 20px; font-weight: 650; opacity: 0; }
+#after.s2 .af-alert .w .fs { opacity: 1; } #after.s2 .af-alert .w .nw { opacity: 0; }
+#after .ln { font-size: 23px; line-height: 1.3; letter-spacing: -0.01em; margin-top: 5px; opacity: 0; transform: translate3d(0, 10px, 0); }
+#after .ln b { font-weight: 700; white-space: nowrap; }
+#after .ln.big { font-size: 31px; line-height: 1.16; font-weight: 700; letter-spacing: -0.02em; margin-top: 2px; }
+#after.s1 .ln { opacity: 1; transform: none; transition: opacity 460ms var(--fade), transform 700ms var(--ease); transition-delay: calc(650ms + var(--i) * 260ms); }
+
+/* build 2: the mails arrive below it in time order; each gets its mark a moment later */
+#after .ph-card[data-mail] { top: calc(228px + var(--i) * 108px); transform: translate3d(0, 46px, 0); z-index: 30; transition: opacity 240ms var(--fade), transform 360ms var(--fade); }
+#after.s2 .ph-card[data-mail] { opacity: 1; transform: none; transition: opacity 420ms var(--fade), transform 820ms var(--ease); transition-delay: calc(150ms + var(--i) * 330ms); }
+#after .ph-card[data-mail] .w { position: relative; width: 150px; height: 24px; }
+#after .ph-card[data-mail] .w span { position: absolute; right: 0; top: 0; line-height: 24px; white-space: nowrap; transition: opacity 360ms var(--fade); }
+#after .ph-card[data-mail] .rd { display: flex; align-items: center; gap: 6px; font-size: 20px; font-weight: 650; color: #086373; opacity: 0; }
+#after.s2 .ph-card[data-mail] .rd { opacity: 1; transition-delay: calc(950ms + var(--i) * 330ms); }
+#after.s2 .ph-card[data-mail] .nw { opacity: 0; transition-delay: calc(850ms + var(--i) * 330ms); }
+
+/* build 3: the closing line and the order of events (no clock times) */

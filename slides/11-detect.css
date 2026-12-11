@@ -1,0 +1,28 @@
+#detect .dt-formula { position: absolute; right: var(--margin); top: 150px; font-size: 26px; color: var(--ink-2); }
+#detect .dt-formula b { color: var(--ink); font-weight: 700; }
+#detect .dt-svg { position: absolute; left: var(--margin); top: 286px; overflow: visible; }
+#detect .dt-svg text { font-family: var(--font); }
+#detect .dt-grid { fill: none; stroke: var(--line); stroke-width: 2; }
+#detect .dt-grid.zero { stroke: var(--ink-3); }
+#detect .dt-tick { font: 500 20px/1 var(--font); fill: var(--ink-3); text-anchor: end; font-variant-numeric: tabular-nums; }
+#detect .dt-unit { font: 500 20px/1 var(--font); fill: var(--ink-3); }
+#detect .dt-x { font: 500 20px/1 var(--font); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+#detect .dt-x.end { text-anchor: end; }
+#detect .dt-cap { font: 500 22px/1 var(--font); fill: var(--ink-2); }
+#detect .dt-days path { stroke: var(--ink); stroke-width: 5; fill: none; }
+#detect .dt-bracket { fill: none; stroke: var(--accent); stroke-width: 3; }
+#detect .dt-wlab { font: 650 24px/1 var(--font); fill: var(--accent); text-anchor: middle; }
+/* the window rolls in from the left: the same bracket, a month earlier, sliding to its place */
+#detect .dt-roll { transform: translate3d(-270px, 0, 0); transition: opacity 400ms var(--fade), transform 1500ms cubic-bezier(0.45, 0, 0.2, 1) 300ms; }
+#detect .dt-roll.on { transform: none; }
+#detect .dt-th { fill: none; stroke: var(--accent); stroke-width: 3.5; stroke-linejoin: round; }
+#detect .dt-thl { font: 700 24px/1 var(--font); fill: var(--accent); text-anchor: middle; font-variant-numeric: tabular-nums; }
+#detect .dt-bound { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 3 7; }
+#detect .dt-qh path { stroke: var(--ink); stroke-width: 4.5; fill: none; }
+#detect .dt-qh path.f { stroke: var(--hl); }
+#detect .dt-ep { fill: var(--hl); opacity: 0.13; }
+#detect .dt-epl { font: 700 26px/1 var(--font); fill: var(--ink); text-anchor: end; font-variant-numeric: tabular-nums; }
+#detect .dt-epn { font: 700 24px/1 var(--font); fill: var(--hl-ink); text-anchor: middle; }
+#detect .dt-lead { position: absolute; left: var(--margin); top: 884px; color: var(--ink); }
+#detect .dt-bl { font: 500 20px/1 var(--font); fill: var(--accent); text-anchor: end; }
+#detect .dt-x.mid { text-anchor: middle; }

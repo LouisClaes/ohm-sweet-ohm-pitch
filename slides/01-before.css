@@ -1,0 +1,79 @@
+/* ---------- the phone, shared by slides 1 and 2 (560 x 1180, bleeds off the bottom edge) ---------- */
+:is(#before, #after) .ph-rig { position: absolute; left: 1200px; top: 112px; width: 560px; height: 1180px; }
+:is(#before, #after) .ph-buzz, :is(#before, #after) .ph { position: absolute; inset: 0; }
+:is(#before, #after) .ph-frame { position: absolute; inset: 0; border-radius: 88px; padding: 5px;
+  background: linear-gradient(150deg, #d3d6da 0%, #8b8f96 12%, #eceef0 27%, #767a81 46%, #b9bdc2 63%, #6c7077 82%, #cfd2d6 100%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.4), 0 0 0 1px rgba(0,0,0,.5), 0 60px 110px rgba(12,52,61,.24), 0 22px 44px rgba(12,52,61,.16); }
+:is(#before, #after) .ph-bezel { width: 100%; height: 100%; border-radius: 83px; padding: 11px; background: #030304; }
+:is(#before, #after) .ph-screen { position: relative; width: 100%; height: 100%; border-radius: 72px; overflow: hidden; color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(120% 46% at 50% 92%, rgba(150,196,202,.5) 0%, rgba(150,196,202,0) 64%), linear-gradient(174deg, #0a2a32 0%, #12424d 30%, #2b6a75 66%, #6fa1a8 100%); }
+:is(#before, #after) .ph-btn { position: absolute; width: 5px; border-radius: 2px; background: linear-gradient(90deg, #6a6e75, #c7cacf 55%, #7b7f86); }
+:is(#before, #after) .ph-btn.a { left: -4px; top: 190px; height: 46px; } :is(#before, #after) .ph-btn.u { left: -4px; top: 270px; height: 82px; }
+:is(#before, #after) .ph-btn.d { left: -4px; top: 372px; height: 82px; } :is(#before, #after) .ph-btn.p { right: -4px; top: 312px; height: 130px; }
+:is(#before, #after) .ph-island { position: absolute; top: 14px; left: 50%; width: 152px; height: 44px; margin-left: -76px; border-radius: 22px; background: #000; }
+:is(#before, #after) .ph-island::after { content: ""; position: absolute; right: 15px; top: 14px; width: 16px; height: 16px; border-radius: 50%; background: radial-gradient(circle at 38% 34%, #31435f 0%, #0d121c 58%, #05070b 100%); }
+:is(#before, #after) .ph-status { position: absolute; top: 27px; right: 48px; display: flex; align-items: center; gap: 7px; font-size: 19px; font-weight: 600; line-height: 1; }
+:is(#before, #after) .ph-status .sig { display: flex; align-items: flex-end; gap: 2px; height: 15px; }
+:is(#before, #after) .ph-status .sig i { width: 4px; border-radius: 1.5px; background: #fff; }
+:is(#before, #after) .ph-status .bat { position: relative; width: 33px; height: 16px; padding: 2px; border: 2px solid rgba(255,255,255,.55); border-radius: 5px; }
+:is(#before, #after) .ph-status .bat span { display: block; width: 76%; height: 100%; border-radius: 2px; background: #fff; }
+:is(#before, #after) .ph-date { position: absolute; top: 80px; left: 0; right: 0; text-align: center; font-size: 25px; font-weight: 600; line-height: 1; opacity: .94; }
+:is(#before, #after) .ph-time { position: absolute; top: 110px; left: 0; right: 0; text-align: center; font-size: 108px; font-weight: 650; line-height: 1; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; }
+:is(#before, #after) .ph-glare { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(118deg, rgba(255,255,255,.08) 0%, rgba(255,255,255,.02) 30%, rgba(255,255,255,0) 46%); }
+
+:is(#before, #after) .ph-stack { position: absolute; top: 246px; left: 9px; right: 9px; height: 900px; }
+:is(#before, #after) .ph-card { position: absolute; left: 0; right: 0; top: 0; height: 98px; border-radius: 28px; background: #fff; color: #14262b;
+  box-shadow: 0 10px 26px rgba(4,24,30,.22); opacity: 0; transform-origin: 50% 100%; will-change: transform, opacity;
+  transition: transform 760ms var(--ease), opacity 420ms var(--fade); }
+:is(#before, #after) .ph-in { display: flex; flex-direction: column; justify-content: center; gap: 5px; height: 100%; padding: 0 22px; transition: opacity 160ms linear; }
+:is(#before, #after) .ph-card.deep .ph-in { opacity: 0; transition-duration: 60ms; }
+/* older cards fall into shade; the cards stay opaque, so the stack never shows text through text */
+:is(#before, #after) .ph-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: #1d4d58; opacity: var(--shade, 0); pointer-events: none; transition: opacity 120ms linear; }
+:is(#before, #after) .ph-app { flex: none; width: 54px; height: 54px; border-radius: 13px; display: grid; place-items: center; background: var(--accent); }
+:is(#before, #after) .ph-body { flex: 1; min-width: 0; }
+:is(#before, #after) .ph-row { display: flex; justify-content: space-between; align-items: baseline; }
+:is(#before, #after) .ph-row .t { font-size: 24px; font-weight: 650; line-height: 1.25; letter-spacing: -0.01em; }
+:is(#before, #after) .ph-row .w { font-size: 18px; color: #55686e; }
+:is(#before, #after) .ph-in .ph-row { height: 40px; align-items: center; }
+:is(#before, #after) .ph-logo { display: block; width: auto; }
+:is(#before, #after) .ph-card .m .ic { display: inline-block; vertical-align: -4px; margin: 0 8px 0 0; }
+:is(#before, #after) .ph-card .m { font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; white-space: nowrap; }
+:is(#before, #after) .ph-card.is-call .m { color: var(--bad); font-weight: 600; }
+:is(#before, #after) .ph-badge { position: absolute; right: -46px; top: -30px; min-width: 92px; height: 92px; padding: 0 20px; border-radius: 46px; display: grid; place-items: center;
+  background: var(--bad); color: #fff; font: 700 46px/1 var(--font-display); letter-spacing: -0.02em; box-shadow: 0 0 0 6px var(--bg);
+  transform: scale(0); transition: transform 420ms var(--ease); }
+:is(#before, #after) .ph-badge.up { transform: none; }
+
+/* ---------- slide 1 ---------- */
+/* the phone stands centred between the two halves of the question, then steps aside at build 2 (1200 - 520 = 680) */
+#before .ph-rig { transform: translate3d(-520px, 0, 0); transition: transform 950ms var(--ease); }
+#before.s2 .ph-rig { transform: none; }
+/* coming back from slide 2 the phone is already there: no crossfade dip */
+#before.is-active.back { transition: none; }
+
+#before .bf-hook { position: absolute; left: 0; right: 0; top: 486px; font: 700 124px/1 var(--font-display); letter-spacing: -0.045em; }
+#before .bf-hook span { position: absolute; top: 0; white-space: nowrap; }
+#before .bf-hook .l { right: 1304px; }
+#before .bf-hook .r { left: 1298px; }
+
+#before .bf-title { max-width: 1060px; }
+#before .bf-title.on { --delay: 350ms; }
+#before .bf-illus { position: absolute; left: var(--margin); top: 940px; }
+
+/* the scramble: no boxes, no order, always moving a little; attention jumps from one source to the next */
+#before .bf-src { position: absolute; opacity: 0; transform: translate3d(220px, 0, 0) scale(.9); transition: opacity 260ms var(--fade), transform 360ms var(--fade); }
+#before.s2 .bf-src { opacity: 1; transform: none; transition: opacity 420ms var(--fade), transform 900ms var(--ease); transition-delay: calc(420ms + var(--i) * 95ms); }
+#before .bf-src span { display: block; margin-top: 16px; font: 600 30px/1 var(--font); letter-spacing: -0.015em; white-space: nowrap; }
+#before .bf-src svg { overflow: visible; }
+#before .bf-src path { fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+#before .bf-src path.h { stroke-width: 1.5; opacity: .5; }
+#before .bf-src path.h2 { stroke-width: 6; opacity: .3; }
+#before .bf-src rect { fill: #fff; stroke: var(--ink); stroke-width: 2.5; }
+#before .bf-src rect.f { fill: var(--ink); }
+#before.s2 .bf-drift { animation: bf-drift calc(2.6s + var(--i) * .37s) ease-in-out calc(var(--i) * -1.3s) infinite alternate, bf-look 4.9s steps(1) calc(1.6s + var(--i) * .7s) infinite; }
+#before.s2 .bf-src:nth-child(even) .bf-drift { animation-direction: alternate-reverse, normal; }
+@keyframes bf-drift { from { transform: translate3d(-9px, 5px, 0); } to { transform: translate3d(10px, -6px, 0); } }
+@keyframes bf-look { 0% { opacity: 1; } 14.28% { opacity: .55; } 100% { opacity: .55; } }
+/* going back from slide 2: a clean cut, so its words never overlap this slide's field */
+#before.is-active.back ~ #after.leaving { transition: none; visibility: hidden; }

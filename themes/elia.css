@@ -1,0 +1,28 @@
+/* Theme: Elia Group hackathon look. Teal and orange are the exact values in the organisers' Pitching Training PDF
+   (#0c343d, #e66c00, text #1e293b). Titillium Web is the PDF's typeface; Segoe UI is the fallback until it is installed. */
+:root {
+  --font: "Titillium Web", "Segoe UI Variable Display", "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font);
+  --mono: "Cascadia Mono", "SF Mono", ui-monospace, Consolas, monospace;
+  --bg: #FFFFFF;
+  --surface: #F8FAFB;
+  --line: rgba(12, 52, 61, 0.14);
+  --ink: #0C343D;              /* text and every non-highlighted mark */
+  --ink-2: #46626A;
+  --ink-3: #56707A;
+  --muted: rgba(12, 52, 61, 0.16);
+  --accent: #0B7A8C;           /* selected group, links, slide numbers */
+  --hl: #E66C00;               /* Elia orange: the one highlight (the spike, our alert) */
+  --hl-ink: #B45000;           /* orange as small text on white */
+  --ok: #1B7F5C; --warn: #B45309; --bad: #B42318;
+  --shadow: 0 6px 24px rgba(12, 52, 61, 0.10);
+  --logo-blend: normal;
+  --pace-track: rgba(12, 52, 61, 0.08); --pace-tick: rgba(12, 52, 61, 0.32);
+  --letterbox: #0C343D;
+}
+/* small honest label on every mock-up: <span class="illus">Illustration</span> */
+.illus { font: 500 18px/1 var(--mono); color: var(--ink-3); letter-spacing: 0.02em; }
+/* The organisers' own footer band (cropped from their deck, pixels untouched), so both logos appear exactly as they use them. */
+#stage::after { content: ""; position: absolute; z-index: 5; left: 0; bottom: 0; width: 1920px; height: 88px; background: url("../assets/brand/band.jpg") 0 0 / 1920px 88px no-repeat; pointer-events: none; }
+.slide .src { bottom: 104px; }
+#pace { z-index: 6; }

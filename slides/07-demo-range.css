@@ -1,0 +1,22 @@
+/* Slide 4 · Many questions. The windows are AppLive (css/applive.css), the real app; only the slide's own parts are here.
+   A small window is 544 x 306 on the stage; its page is scaled inside it, so its frame is written at stage size. */
+#demo-range .dr-title { top: 96px; font-size: 64px; }
+#demo-range .dr-tile { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+
+/* small windows: rounded, a thin light-ink edge (a white app screen still reads on the white stage) and a soft shadow */
+#demo-range .dr-tile .al { border-radius: 12.5px; box-shadow: 0 0 0 1.5px rgba(12, 52, 61, .20), 0 14px 34px -10px rgba(12, 52, 61, .38); }
+#demo-range .dr-tile .al-view { border-radius: 12.5px; }
+
+/* the demo window of slide 3: first exactly as that slide left it, then in its place in the grid. Its box is scaled as a
+   whole (x 0.37), so the grid look is written 2.7x larger: the same edge, radius and shadow as the small windows. */
+#demo-range .dr-leadbox { position: absolute; left: 0; top: 0; z-index: 2; transform-origin: 0 0; transition: transform var(--d, 0ms) var(--ease); }
+#demo-range .dr-leadbox .al, #demo-range .dr-leadbox .al-view { transition: border-radius var(--d, 0ms) var(--ease), box-shadow var(--d, 0ms) var(--ease); }
+#demo-range .dr-leadbox .al-bar, #demo-range .dr-leadbox .al-cursor { transition: opacity 300ms var(--fade); }
+#demo-range .dr-leadbox.dr-grid .al { border-radius: 33.8px; box-shadow: 0 0 0 4.06px rgba(12, 52, 61, .20), 0 38px 92px -27px rgba(12, 52, 61, .38); }
+#demo-range .dr-leadbox.dr-grid .al-view { border-radius: 33.8px; }
+#demo-range .dr-leadbox.dr-grid .al-bar, #demo-range .dr-leadbox.dr-grid .al-cursor { opacity: 0 !important; }
+
+/* labels above the windows: who or what, in plain words */
+#demo-range .dr-lab { position: absolute; z-index: 1; width: 544px; height: 32px; margin: 0; white-space: nowrap;
+  font: 500 26px/32px var(--font); color: var(--ink-2); }
+#demo-range .dr-lab b { font-weight: 700; color: var(--accent); }

@@ -1,0 +1,13 @@
+/* Slide 3 · the demo. The browser window is AppLive (css/applive.css); only the slide's own parts are here. */
+#demo .dm-title { top: 96px; font-size: 64px; }
+/* the honesty label, top right, only while the example brief is on screen */
+#demo .dm-illus { position: absolute; right: 96px; top: 136px; margin: 0; opacity: 0; color: var(--ink-2); transition: opacity .35s var(--fade, ease); }
+#demo.dm-brief .dm-illus { opacity: 1; }
+
+/* the file chip under "Save as PDF" (its place is set from the real button when the brief opens) */
+#demo .dm-file { position: absolute; z-index: 6; right: 300px; top: 300px; display: flex; align-items: center; gap: 14px; padding: 12px 18px 12px 16px;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px -12px rgba(12, 52, 61, .4);
+  font: 600 22px/1 var(--mono); color: var(--ink); opacity: 0; transform: translateY(-10px);
+  transition: opacity .3s var(--fade, ease), transform .45s cubic-bezier(.22, .8, .2, 1); }
+#demo.dm-saved .dm-file { opacity: 1; transform: none; }
+#demo .dm-file svg { display: block; flex: none; }

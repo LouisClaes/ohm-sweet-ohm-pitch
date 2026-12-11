@@ -1,0 +1,22 @@
+/* shared by the technical slides: the key that says which marks are code and which are the language model */
+.slide .tk-key { position: absolute; right: var(--margin); top: 150px; display: flex; gap: 40px; font-size: 22px; color: var(--ink-2); }
+.slide .tk-key span { display: inline-flex; align-items: center; gap: 12px; }
+.slide .tk-key i { width: 20px; height: 20px; border-radius: 50%; background: var(--ink); }
+.slide .tk-key i.k-lm { background: var(--bg); border: 4px solid var(--accent); }
+.slide .tk-key i.k-ev { background: var(--hl); }
+
+#pipeline .pl-svg { position: absolute; left: var(--margin); top: 300px; overflow: visible; }
+#pipeline .pl-svg text { font-family: var(--font); }
+#pipeline .pl-lane { fill: none; stroke: var(--line); stroke-width: 2; }
+#pipeline .pl-lname { font: 600 20px/1 var(--mono); letter-spacing: 0.14em; fill: var(--ink-3); }
+#pipeline .pl-lname.lm { fill: var(--accent); }
+#pipeline .pl-path { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+#pipeline .pl-c { fill: var(--ink); stroke: var(--bg); stroke-width: 4; }
+#pipeline .pl-a { fill: var(--hl); stroke: var(--bg); stroke-width: 4; }
+#pipeline .pl-m { fill: var(--bg); stroke: var(--accent); stroke-width: 6; }
+#pipeline .pl-name { font: 650 30px/1 var(--font-display); letter-spacing: -0.015em; fill: var(--ink); }
+#pipeline .pl-name.m { fill: var(--accent); }
+#pipeline .pl-sub { font: 500 20px/1 var(--font); fill: var(--ink-2); }
+#pipeline.s2 .pl-node { transition-delay: 0ms; }
+#pipeline.s2 .pl-node.c:not(.g) { opacity: 0.45; }
+#pipeline .pl-lead { position: absolute; left: var(--margin); top: 880px; color: var(--ink); }

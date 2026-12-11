@@ -1,0 +1,16 @@
+#tech .tc-arrows { position: absolute; left: 0; top: 262px; overflow: visible; }
+#tech .tc-arrows path { stroke: var(--ink-3); stroke-width: 2; fill: none; }
+#tech .tc-arrows circle { fill: var(--ink); }
+#tech .tc-arrows circle.lm { fill: var(--bg); stroke: var(--accent); stroke-width: 4; }
+#tech .tc-flow { position: absolute; left: var(--margin); top: 334px; width: 1728px; height: 250px; }
+#tech .tc-col { position: absolute; top: 0; width: 330px; }
+#tech h3 { font: 650 32px/1.15 var(--font-display); letter-spacing: -0.015em; margin-bottom: 14px; }
+#tech .tc-col li { line-height: 1.5; }
+#tech .tc-col.lm h3 { color: var(--accent); }
+#tech .tc-guard { position: absolute; left: var(--margin); top: 590px; width: 1728px; padding: 26px 0; border-top: 1px solid var(--line); display: flex; align-items: baseline; gap: 48px; }
+#tech .tc-guard code { font: 500 34px/1.2 var(--mono); white-space: nowrap; }
+#tech .tc-guard b { color: var(--accent); font-weight: 600; }
+#tech .tc-path { position: absolute; left: var(--margin); top: 730px; width: 1728px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+#tech .tc-path section { border-top: 4px solid var(--muted); padding-top: 20px; }
+#tech .tc-path section.now { border-color: var(--accent); }
+#tech .tc-path p { line-height: 1.5; }

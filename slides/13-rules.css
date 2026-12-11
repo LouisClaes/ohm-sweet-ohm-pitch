@@ -1,0 +1,31 @@
+#rules .ru-col { position: absolute; top: 316px; }
+#rules .ru-col.c1 { left: var(--margin); width: 560px; }
+#rules .ru-col.c2 { left: 742px; width: 500px; }
+#rules .ru-col.c3 { left: 1330px; width: 494px; }
+#rules .kicker { margin-bottom: 30px; }
+#rules .kicker.lm { color: var(--accent); }
+#rules code { font: 500 25px/1 var(--mono); color: var(--ink); white-space: nowrap; }
+#rules .ru-facts li { display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid var(--line); }
+#rules .ru-facts li:first-child { border-top: 1px solid var(--line); }
+#rules .ru-t { display: inline-flex; align-items: center; gap: 10px; width: 132px; font: 600 22px/1 var(--font); color: var(--ink); }
+#rules .ru-t i { width: 18px; height: 18px; border-radius: 50%; background: var(--ink); flex: none; }
+#rules .false .ru-t i { background: var(--bg); border: 3px solid var(--ink); }
+#rules .unknown .ru-t { color: var(--ink-3); }
+#rules .unknown .ru-t i { background: var(--bg); border: 3px dotted var(--ink-3); }
+#rules .ru-n { margin-top: 26px; }
+#rules .ru-n b, #rules .ru-lead b { color: var(--ink); font-weight: 700; }
+#rules .ru-wire { position: absolute; left: 0; top: 0; pointer-events: none; }
+#rules .ru-wire path { fill: none; stroke: var(--accent); stroke-width: 3; }
+#rules .ru-label { font: 700 36px/1.1 var(--font-display); letter-spacing: -0.02em; color: var(--accent); margin-bottom: 44px; }
+#rules .ru-rule { display: flex; flex-direction: column; gap: 30px; padding-left: 22px; border-left: 5px solid var(--accent); }
+#rules .ru-rule code { font-size: 32px; font-weight: 600; }
+#rules .ru-rule b { color: var(--accent); }
+#rules .ru-gloss { margin-top: 40px; font-size: 24px; }
+#rules .ru-verdict { display: flex; align-items: baseline; gap: 26px; margin-top: 68px; }
+#rules .ru-verdict code { font-size: 30px; }
+#rules .ru-verdict b { font: 700 56px/1 var(--font-display); letter-spacing: -0.03em; color: var(--ink); }
+#rules .ru-status { display: inline-flex; align-items: center; gap: 14px; margin: 30px 0 46px; font: 650 28px/1 var(--font); color: var(--ink); }
+#rules .ru-status i { width: 22px; height: 22px; border-radius: 50%; border: 5px solid var(--accent); }
+#rules .ru-kleene { display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px; padding-top: 30px; border-top: 1px solid var(--line); }
+#rules .ru-kleene code { font-size: 24px; color: var(--ink-2); }
+#rules .ru-lead { position: absolute; left: var(--margin); top: 884px; color: var(--ink); font-size: 32px; }

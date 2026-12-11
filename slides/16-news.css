@@ -1,0 +1,24 @@
+#news .nw-svg { position: absolute; left: var(--margin); top: 216px; overflow: visible; }
+#news .nw-svg text { font-family: var(--font); }
+#news .nw-num { font: 700 88px/1 var(--font-display); letter-spacing: -0.035em; fill: var(--ink); font-variant-numeric: tabular-nums; }
+#news .nw-num.lm { fill: var(--accent); }
+#news .nw-lab { font: 500 24px/1.2 var(--font); fill: var(--ink-2); }
+#news .nw-sub { font: 500 19px/1.2 var(--font); fill: var(--ink-3); }
+#news .nw-sub.mid { text-anchor: middle; }
+#news .nw-dots circle { fill: var(--ink); }
+#news .nw-funnel { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
+#news .nw-in { fill: none; stroke: var(--ink-3); stroke-width: 2; }
+#news .nw-out { fill: none; stroke: var(--ink); stroke-width: 3; }
+#news .nw-arrow { fill: none; stroke: var(--ink-3); stroke-width: 2; }
+#news #nw-head path { fill: var(--ink-3); }
+#news .nw-day { fill: var(--bg); stroke: var(--ink); stroke-width: 3; }
+#news .nw-day.ev { fill: var(--hl); stroke: var(--hl); }
+#news .nw-frags rect { fill: var(--bg); stroke: var(--accent); stroke-width: 3; }
+#news .nw-frags path { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+#news .nw-q { font: 700 64px/1 var(--font-display); fill: var(--ink); }
+#news .nw-quote { fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; }
+#news .nw-v { fill: var(--bg); stroke: var(--ink); stroke-width: 3; }
+#news .nw-v.v0 { fill: var(--ok); stroke: var(--ok); }
+#news .nw-v.v2 { fill: var(--muted); stroke: none; }
+#news .nw-vt { font: 600 23px/1 var(--font); fill: var(--ink); }
+#news .nw-foot { position: absolute; left: var(--margin); top: 828px; font-size: 28px; color: var(--ink); }

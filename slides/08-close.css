@@ -1,0 +1,14 @@
+#close .cl-line { position: absolute; left: var(--margin); top: 250px; width: 1600px; }
+#close .cl-line.h-hero { top: 290px; }
+#close .cl-track { position: absolute; left: var(--margin); top: 640px; width: 1728px; height: 120px; }
+#close .cl-rule { position: absolute; left: 0; right: 0; top: 59px; height: 2px; background: var(--line); }
+#close .cl-q, #close .cl-a { position: absolute; left: 0; top: 50%; border-radius: 50%; }
+#close .cl-q { width: 30px; height: 30px; margin-top: -15px; background: var(--ink); transform: translate3d(calc(var(--i) * 132px), 0, 0); transition: transform 900ms var(--ease) calc(300ms + (7 - var(--i)) * 40ms); }
+#close .cl-a { width: 72px; height: 72px; margin-top: -36px; background: var(--hl); transform: translate3d(1560px, 0, 0); transition: transform 1100ms var(--ease) 120ms; }
+#close.s1 .cl-a { transform: none; }
+#close.s1 .cl-q { transform: translate3d(calc(240px + var(--i) * 132px), 0, 0); }
+#close .cl-key { position: absolute; left: var(--margin); top: 800px; display: flex; gap: 56px; font-size: 26px; }
+#close .cl-key span { display: inline-flex; align-items: center; gap: 14px; }
+#close .cl-key i { width: 18px; height: 18px; border-radius: 50%; background: var(--ink); }
+#close .cl-key .k-a { background: var(--hl); }
+#close .cl-team { position: absolute; left: var(--margin); top: 800px; }

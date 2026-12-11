@@ -1,0 +1,30 @@
+/* AppLive (js/applive.js): the real app running in one browser window. The window's place and size on the
+   1920 x 1080 stage are set by AppLive.mount(); inside .al-scale everything is in app pixels (1280 x 720). */
+.al { position: absolute; z-index: 2; border-radius: 0 0 13.8px 13.8px; background: #fff;
+  box-shadow: 0 23px 61px -18px rgba(10, 30, 50, .38), 0 0 0 1.15px rgba(12, 52, 61, .16); }
+/* the browser bar: the same sizes as AppWin's bar at window scale 1.15 (54 px x 0.767), so slide 4 can take the window over */
+.al-bar { position: absolute; left: 0; right: 0; top: -41.4px; height: 41.4px; border-radius: 13.8px 13.8px 0 0; background: #e9edf0;
+  display: flex; align-items: center; gap: 7.7px; padding: 0 16.9px; }
+.al-bar i { width: 10.7px; height: 10.7px; border-radius: 50%; background: #c3ccd3; }
+.al-bar .al-url { margin-left: 16.9px; padding: 5.4px 16.9px; border-radius: 999px; background: #fff; color: #56707a; font: 500 14.6px/1 var(--mono, monospace); letter-spacing: .02em; }
+.al-view { position: absolute; inset: 0; overflow: hidden; border-radius: 0 0 13.8px 13.8px; background: #fff; pointer-events: none; }
+.al-scale { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; transform-origin: 0 0; }
+.al-frame { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; border: 0; background: #fff; opacity: 0; z-index: 0; }
+.al-frame.on { opacity: 1; z-index: 1; }
+.al-frame--doc { z-index: 2; }
+.al-frame--doc.on { z-index: 2; }
+
+/* the mouse pointer: its tip is the point */
+.al-cursor { position: absolute; left: 0; top: 0; width: 24px; height: 24px; margin: -2px 0 0 -5px; opacity: 0; z-index: 5; pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .45)); }
+.al-cursor svg { display: block; }
+.al-ring { position: absolute; left: -13px; top: -16px; width: 36px; height: 36px; border-radius: 50%; border: 2.5px solid #f79a3e; opacity: 0; transform: scale(.3); }
+.al-cursor.al-click .al-ring { animation: al-ring .55s ease-out; }
+.al-cursor.al-click svg { animation: al-press .3s ease-out; }
+@keyframes al-ring { 0% { opacity: .95; transform: scale(.3); } 100% { opacity: 0; transform: scale(1.5); } }
+@keyframes al-press { 40% { transform: scale(.84); } }
+.al--nocursor .al-cursor { display: none; }
+
+/* a slide with brand: false gives the app the whole stage: the organisers' band steps aside for it */
+#stage::after { transition: opacity .4s; }
+#stage.no-brand::after { opacity: 0; }

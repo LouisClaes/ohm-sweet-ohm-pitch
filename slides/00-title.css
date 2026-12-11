@@ -1,0 +1,8 @@
+#title .tt-bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+/* the name exactly as in the app bar (page.html .brand__name): Jura 600, +0.07em, #1f2c3a and #f4701e, kept as an image so it needs no font */
+#title .tt-name { position: absolute; left: 102px; top: 384px; margin: 0; }
+#title .tt-name img { display: block; }
+#title .tt-team { position: absolute; left: 102px; top: 512px; font: 600 56px/1 var(--font-display); letter-spacing: -0.02em; color: var(--accent); }
+#title .tt-ch { position: absolute; left: 102px; top: 604px; font: 500 30px/1 var(--font); color: var(--ink-2); }
+/* the background already carries both logos at the bottom */
+#stage:has(#title.is-active)::after { opacity: 0; }

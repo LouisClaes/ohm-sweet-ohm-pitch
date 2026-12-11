@@ -1,0 +1,29 @@
+#precedent .pc-svg { position: absolute; left: var(--margin); top: 306px; overflow: visible; }
+#precedent .pc-svg text { font-family: var(--font); }
+#precedent .pc-k { font: 600 20px/1 var(--mono); letter-spacing: 0.14em; fill: var(--ink-3); }
+#precedent .pc-k.lm { fill: var(--ink-3); }
+#precedent .n { font-weight: 700; fill: var(--ink); font-variant-numeric: tabular-nums; }
+#precedent .pc-big { font: 500 44px/1 var(--font-display); fill: var(--ink-2); letter-spacing: -0.02em; }
+#precedent .pc-big .n { font-size: 76px; letter-spacing: -0.035em; }
+#precedent .pc-bigl { font: 500 26px/1 var(--font); fill: var(--ink-2); }
+#precedent .pc-line { stroke: var(--line); stroke-width: 2; }
+#precedent .pc-arc { fill: none; stroke: var(--accent); stroke-width: 3; }
+#precedent .pc-arcl { font: 650 24px/1 var(--font); fill: var(--accent); text-anchor: middle; paint-order: stroke; stroke: var(--bg); stroke-width: 10px; }
+#precedent .pc-hyp { fill: var(--bg); stroke: var(--ink); stroke-width: 5; }
+#precedent .pc-hyp.over { fill: none; }
+#precedent .pc-ev { fill: var(--hl); }
+#precedent .pc-name { font: 650 26px/1 var(--font-display); fill: var(--ink); text-anchor: middle; }
+#precedent .pc-st { font: 500 22px/1 var(--font); fill: var(--ink-2); text-anchor: middle; }
+#precedent .pc-chain { stroke: var(--ink-3); stroke-width: 2.5; fill: none; }
+#precedent .pc-step { fill: var(--ink); stroke: var(--bg); stroke-width: 4; }
+#precedent .pc-step.k-q { fill: var(--bg); stroke: var(--accent); stroke-width: 5; }
+#precedent .pc-step.k-ok { fill: var(--ok); }
+#precedent .pc-sn { font: 650 25px/1 var(--font-display); fill: var(--ink); }
+#precedent .pc-ss { font: 500 21px/1 var(--font); fill: var(--ink-2); }
+#precedent .pc-div { stroke: var(--line); stroke-width: 2; }
+#precedent .pc-rn { font: 650 28px/1 var(--font-display); fill: var(--ink); }
+#precedent .pc-bar { fill: var(--muted); }
+#precedent .pc-bar.win { fill: var(--ink); }
+#precedent .pc-bn { font: 500 26px/1 var(--font); fill: var(--ink-2); }
+#precedent .pc-note { font: 500 24px/1 var(--font); fill: var(--ink-2); }
+#precedent .pc-lead { position: absolute; left: var(--margin); top: 884px; color: var(--ink); }
